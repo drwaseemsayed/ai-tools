@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#3b5bfd">
+<title>أدوات الذكاء الاصطناعي — 87 أداة مجانية في مكان واحد</title>
+<meta name="description" content="87 أداة ذكاء اصطناعي عربية الواجهة ببحث فوري وتصنيفات، كلها مجانية أو فيها خطة مجانية وبلينكات رسمية.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f5f7fb; --bg2:#eef2fb; --card:#ffffff; --ink:#111726; --muted:#5c6577;
+  --line:#e3e8f2; --brand:#3b5bfd; --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);
+  --yes:#0f9d58; --yes-bg:#e8f7ee; --tier:#b45309; --tier-bg:#fdf1e0;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0c0f14; --bg2:#0f141b; --card:#151b24; --ink:#e9eef7; --muted:#98a2b3;
+    --line:#222a35; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35);
+    --yes:#4ade80; --yes-bg:#10331f; --tier:#fbbf24; --tier-bg:#3a2a0a; }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:radial-gradient(1200px 600px at 80% -10%, var(--bg2), var(--bg)) no-repeat, var(--bg);
+  color:var(--ink); font-family:"Segoe UI","Noto Kufi Arabic","Helvetica Neue",Tahoma,Arial,sans-serif;
+  line-height:1.65; font-size:16px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 14px}
+header.top{
+  position:sticky; top:0; z-index:20; backdrop-filter:saturate(180%) blur(14px);
+  background:color-mix(in srgb, var(--bg) 82%, transparent); border-bottom:1px solid var(--line);
+}
+.hero{display:flex;flex-direction:column;gap:8px;padding-block:14px 12px}
+.brandline{display:flex;align-items:center;gap:10px;min-width:0}
+h1{font-size:clamp(19px,5.1vw,26px);margin:0;letter-spacing:-.2px;line-height:1.75;padding:4px 0 0}
+h1 .dot{color:var(--brand)}
+.badge-n{font-size:12px;font-weight:700;color:var(--brand);background:color-mix(in srgb,var(--brand) 12%,transparent);
+  border:1px solid color-mix(in srgb,var(--brand) 26%,transparent); padding:4px 10px; border-radius:999px; white-space:nowrap}
+.lead{margin:0;color:var(--muted);font-size:13.5px}
+.lead b{color:var(--ink);font-weight:700}
+.searchbox{position:relative;display:flex;align-items:center}
+.searchbox svg{position:absolute;inset-inline-start:14px;width:18px;height:18px;color:var(--muted);pointer-events:none}
+input[type=search]{
+  width:100%; padding:13px 44px 13px 42px; border-radius:14px; border:1px solid var(--line);
+  background:var(--card); color:var(--ink); font:inherit; font-size:15px; box-shadow:var(--shadow);
+  appearance:none; outline:none;
+}
+input[type=search]:focus{border-color:var(--brand); box-shadow:0 0 0 4px color-mix(in srgb,var(--brand) 16%,transparent)}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none}
+.clear{position:absolute;inset-inline-end:10px;border:0;background:transparent;color:var(--muted);font-size:20px;
+  line-height:1;padding:6px 8px;border-radius:8px;cursor:pointer;display:none}
+.clear.show{display:block}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--ink);
+  padding:7px 12px; border-radius:999px; font:inherit; font-size:13px; cursor:pointer; white-space:nowrap;
+  transition:transform .12s ease, border-color .12s ease;
+}
+.chip b{font-weight:700;color:var(--muted);font-size:11.5px;margin-inline-start:3px}
+.chip:hover{transform:translateY(-1px);border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.is-active b{color:#dfe4ff}
+main{padding:16px 0 8px}
+.group{margin:0 0 26px; scroll-margin-top:190px}
+.group-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 10px}
+.group-head h2{font-size:16.5px;margin:0;font-weight:700;display:flex;align-items:center;gap:8px}
+.dotmark{width:9px;height:9px;border-radius:50%;background:var(--h);display:inline-block;box-shadow:0 0 0 4px color-mix(in srgb,var(--h) 18%,transparent)}
+.group-head .count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr;gap:11px}
+@media (min-width:640px){ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px} }
+@media (min-width:1000px){ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px} }
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px;
+  display:flex; flex-direction:column; gap:10px; box-shadow:var(--shadow);
+  transition:transform .14s ease, box-shadow .14s ease, border-color .14s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--h) 45%,var(--line))}
+.card-top{display:flex;align-items:center;gap:10px}
+.logo{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;display:grid;place-items:center;
+  font-weight:800;font-size:17px;color:#fff;background:linear-gradient(140deg,var(--h),color-mix(in srgb,var(--h) 62%,#000 8%));
+  box-shadow:0 4px 12px color-mix(in srgb,var(--h) 30%,transparent)
+}
+.names{min-width:0}
+.card h3{margin:0;font-size:15.5px;font-weight:700;letter-spacing:.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{font-size:11.5px;color:var(--muted)}
+.desc{margin:0;color:var(--muted);font-size:13.5px;line-height:1.7;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:2px}
+.pill{font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.free-yes{color:var(--yes);background:var(--yes-bg)}
+.free-tier{color:var(--tier);background:var(--tier-bg)}
+.go{
+  font-size:13px;font-weight:700;color:var(--brand);border:1px solid color-mix(in srgb,var(--brand) 30%,transparent);
+  padding:6px 10px;border-radius:10px;background:color-mix(in srgb,var(--brand) 8%,transparent);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:4px;transition:background .14s ease
+}
+.go:hover{background:color-mix(in srgb,var(--brand) 16%,transparent)}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 10px;font-size:14.5px}
+.empty.show{display:block}
+footer{border-top:1px solid var(--line);margin-top:10px;padding:18px 0 34px;color:var(--muted);font-size:12.5px;text-align:center;line-height:1.8}
+.hint{font-size:12px;color:var(--muted);margin:2px 2px 0}
+kbd{font:inherit;font-size:11px;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 4px;background:var(--card)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap hero">
+    <div class="brandline">
+      <h1>أدوات الذكاء الاصطناعي<span class="dot">.</span></h1>
+    </div>
+    <p class="lead"><b>87 أداة</b> مجانية أو فيها خطة مجانية، وكل لينك بيوصل للموقع الرسمي للأداة.</p>
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input id="q" type="search" placeholder="ابحث باسم الأداة أو باستخدامها، عربي أو إنجليزي" aria-label="بحث في الأدوات" autocomplete="off">
+      <button class="clear" id="clear" aria-label="مسح البحث">×</button>
+    </div>
+    <div class="chips" id="chips"><button class="chip is-active" data-filter="all">الكل <b>87</b></button>
+      <button class="chip" data-filter="محادثة وكتابة">محادثة وكتابة <b>13</b></button>
+      <button class="chip" data-filter="صور">صور <b>10</b></button>
+      <button class="chip" data-filter="فيديو">فيديو <b>10</b></button>
+      <button class="chip" data-filter="صوت وموسيقى">صوت وموسيقى <b>9</b></button>
+      <button class="chip" data-filter="تصميم">تصميم <b>9</b></button>
+      <button class="chip" data-filter="برمجة">برمجة <b>11</b></button>
+      <button class="chip" data-filter="إنتاجية">إنتاجية <b>8</b></button>
+      <button class="chip" data-filter="بحث">بحث <b>9</b></button>
+      <button class="chip" data-filter="تعليم">تعليم <b>8</b></button></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="group" data-cat="محادثة وكتابة" style="--h:#3b5bfd">
+    <div class="group-head"><h2><i class="dotmark"></i>محادثة وكتابة</h2><span class="count">13 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">C</span>
+          <div class="names">
+            <h3 dir="ltr">ChatGPT</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">أشهر مساعد ذكي للمحادثة والكتابة والتلخيص وحل المشاكل. بيفهم العربي كويس وبيدعم رفع الملفات والصور في الخطة المجانية بحدود.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">C</span>
+          <div class="names">
+            <h3 dir="ltr">Claude</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد من Anthropic قوي في الكتابة الطويلة وتحليل الملفات والكود. مفيد لو محتاج نص مترتب وطويل من غير ما يفقد السياق.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">G</span>
+          <div class="names">
+            <h3 dir="ltr">Gemini</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد جوجل المتكامل مع حسابك وخدماتها. بيدعم الصور والصوت وكويس في البحث والتلخيص.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">M</span>
+          <div class="names">
+            <h3 dir="ltr">Microsoft Copilot</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد مايكروسوفت بنسخة ويب مجانية وبحث مباشر من الإنترنت. بيستخدم نماذج GPT وبيعمل صور كمان.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://copilot.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">D</span>
+          <div class="names">
+            <h3 dir="ltr">DeepSeek</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">نموذج مفتوح المصدر قوي في البرمجة والتفكير المنطقي. الاستخدام على الويب مجاني من غير اشتراك.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://chat.deepseek.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">Q</span>
+          <div class="names">
+            <h3 dir="ltr">Qwen Chat</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">شات من علي بابا بنماذج قوية في العربي والبرمجة. مجاني ويسمح برفع ملفات وصور.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://chat.qwen.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">L</span>
+          <div class="names">
+            <h3 dir="ltr">Le Chat</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد من Mistral الأوروبية، سريع وخفيف. فيه بحث في الويب وتوليد صور في الخطة المجانية بحدود.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://chat.mistral.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">G</span>
+          <div class="names">
+            <h3 dir="ltr">Grok</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد من xAI متصل بمحتوى منصة X. الخطة المجانية فيها حد استخدام يومي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://grok.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">G</span>
+          <div class="names">
+            <h3 dir="ltr">Grammarly</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">بيصحح الإنجليزي والقواعد والأسلوب وأنت بتكتب. النسخة المجانية بتغطي التصحيح الأساسي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.grammarly.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">D</span>
+          <div class="names">
+            <h3 dir="ltr">DeepL</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">من أدق أدوات الترجمة الآلية، خصوصًا في اللغات الأوروبية. النسخة المجانية فيها حد لعدد الحروف.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.deepl.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">Q</span>
+          <div class="names">
+            <h3 dir="ltr">QuillBot</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">بيعيد صياغة النصوص ويلخصها ويصحح القواعد. النسخة المجانية محدودة بعدد الكلمات في المرة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://quillbot.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">K</span>
+          <div class="names">
+            <h3 dir="ltr">Kimi</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد من Moonshot AI بيتميز في النصوص الطويلة والملفات الكبيرة. مجاني على الويب من غير اشتراك.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.kimi.com/en" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="محادثة وكتابة">
+        <div class="card-top">
+          <span class="logo" style="--h:#3b5bfd">Z</span>
+          <div class="names">
+            <h3 dir="ltr">Z.ai</h3>
+            <span class="tag">محادثة وكتابة</span>
+          </div>
+        </div>
+        <p class="desc">شات بنماذج GLM من Zhipu، قوي في البرمجة والوكلاء. مجاني على الويب.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://chat.z.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="صور" style="--h:#e0569b">
+    <div class="group-head"><h2><i class="dotmark"></i>صور</h2><span class="count">10 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">L</span>
+          <div class="names">
+            <h3 dir="ltr">Leonardo AI</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">توليد صور بنماذج وستايلات كتير جاهزة. بيديك رصيد مجاني يومي على الخطة المجانية.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://leonardo.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">I</span>
+          <div class="names">
+            <h3 dir="ltr">Ideogram</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">مشهور بكتابة النصوص جوه الصورة بشكل صحيح. مفيد للبوسترات واللوجوهات البسيطة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://ideogram.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">A</span>
+          <div class="names">
+            <h3 dir="ltr">Adobe Firefly</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">توليد صور من أدوبي مدرب على محتوى مرخص. بيديك كريدت مجاني شهريًا وبيتكامل مع أدوات أدوبي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://firefly.adobe.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">P</span>
+          <div class="names">
+            <h3 dir="ltr">Playground</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">محرر صور فيه توليد وتعديل وحذف أجزاء من الصورة. بيديك صور مجانية يوميًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://playgroundai.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">R</span>
+          <div class="names">
+            <h3 dir="ltr">Recraft</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">متخصص في الرسومات والفيكتور والأيقونات. مناسب لتصميم شعارات وأصول بجودة عالية.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.recraft.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">K</span>
+          <div class="names">
+            <h3 dir="ltr">Krea</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">توليد وتحسين صور في الوقت الحقيقي مع أدوات تحكم كتير. فيه استخدام مجاني يومي محدود.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.krea.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">F</span>
+          <div class="names">
+            <h3 dir="ltr">Freepik AI</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">أدوات توليد صور وفيديو جوه مكتبة فريبيك الضخمة. الخطة المجانية بحدود يومية.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.freepik.com/ai" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">C</span>
+          <div class="names">
+            <h3 dir="ltr">Clipdrop</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">مجموعة أدوات صور: شيل خلفية وتكبير وتنضيف وتوليد. فيه استخدام مجاني محدود يوميًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://clipdrop.co/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">B</span>
+          <div class="names">
+            <h3 dir="ltr">Bing Image Creator</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">توليد صور من مايكروسوفت بنموذج DALL·E. مجاني مع رصيد بوستات يومي بحساب مايكروسوفت.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.bing.com/images/create/ai-image-generator" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صور">
+        <div class="card-top">
+          <span class="logo" style="--h:#e0569b">P</span>
+          <div class="names">
+            <h3 dir="ltr">Pixlr</h3>
+            <span class="tag">صور</span>
+          </div>
+        </div>
+        <p class="desc">محرر صور أونلاين فيه توليد وتعديل وشيل عناصر. الخطة المجانية فيها أدوات أساسية وحد حفظ يومي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://pixlr.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="فيديو" style="--h:#f0742b">
+    <div class="group-head"><h2><i class="dotmark"></i>فيديو</h2><span class="count">10 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">R</span>
+          <div class="names">
+            <h3 dir="ltr">Runway</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">من أقوى أدوات توليد وتحرير الفيديو بالذكاء الاصطناعي. الكريدت المجاني بيكفي لتجارب قصيرة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://runway.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">P</span>
+          <div class="names">
+            <h3 dir="ltr">Pika</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">توليد فيديو قصير من صورة أو وصف نصي بستايلات لطيفة. فيه كريدت مجاني شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://pika.art/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">L</span>
+          <div class="names">
+            <h3 dir="ltr">Luma Dream Machine</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">فيديوهات واقعية من نص أو صورة بحركة كاميرا سلسة. النسخة المجانية بحد استخدام شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://lumalabs.ai/app" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">K</span>
+          <div class="names">
+            <h3 dir="ltr">Kling AI</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">توليد فيديو قوي في الحركة الواقعية والمشاهد السينمائية. بيديك كريدت مجاني يومي عند التسجيل.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://kling.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">H</span>
+          <div class="names">
+            <h3 dir="ltr">Hailuo AI</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">توليد فيديو من MiniMax بجودة عالية. فيه استخدام مجاني محدود يوميًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://hailuoai.video/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">H</span>
+          <div class="names">
+            <h3 dir="ltr">HeyGen</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">أفاتار ناطق وفيديو تسويقي بلغات كتير. الخطة المجانية بتدي دقايق محدودة شهريًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.heygen.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">S</span>
+          <div class="names">
+            <h3 dir="ltr">Synthesia</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">فيديوهات شرح بأفاتار بشري من غير كاميرا. فيه خطة مجانية بفيديو قصير واحد.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.synthesia.io/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">C</span>
+          <div class="names">
+            <h3 dir="ltr">CapCut</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">محرر فيديو فيه أدوات ذكاء اصطناعي: ترجمة وشيل خلفية وتفريغ صوتي. النسخة الأساسية مجانية.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">D</span>
+          <div class="names">
+            <h3 dir="ltr">Descript</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">بتحرر الفيديو عن طريق تعديل النص المكتوب. النسخة المجانية بحد ساعات شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.descript.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="فيديو">
+        <div class="card-top">
+          <span class="logo" style="--h:#f0742b">I</span>
+          <div class="names">
+            <h3 dir="ltr">InVideo AI</h3>
+            <span class="tag">فيديو</span>
+          </div>
+        </div>
+        <p class="desc">بيعمل فيديو كامل من وصف نصي. الخطة المجانية فيها علامة مائية وحد أسبوعي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://invideo.io/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="صوت وموسيقى" style="--h:#12a594">
+    <div class="group-head"><h2><i class="dotmark"></i>صوت وموسيقى</h2><span class="count">9 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">E</span>
+          <div class="names">
+            <h3 dir="ltr">ElevenLabs</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">من أفضل أدوات تحويل النص لصوت طبيعي بلغات كتير. الخطة المجانية بحد أحرف شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://elevenlabs.io/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">S</span>
+          <div class="names">
+            <h3 dir="ltr">Suno</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">بيعمل أغنية كاملة بكلمات وغناء من وصف. بيديك رصيد مجاني يومي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://suno.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">U</span>
+          <div class="names">
+            <h3 dir="ltr">Udio</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">توليد موسيقى وأغاني بجودة عالية مع تحكم في الستايل. فيه كريدت مجاني شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.udio.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">M</span>
+          <div class="names">
+            <h3 dir="ltr">Murf AI</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">تحويل نص لصوت احترافي للفيديوهات والعروض. الخطة المجانية بحد دقايق شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://murf.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">S</span>
+          <div class="names">
+            <h3 dir="ltr">Speechify</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">بيقرأ أي نص أو PDF بصوت طبيعي. النسخة المجانية فيها أصوات أساسية وحد استخدام.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://speechify.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">A</span>
+          <div class="names">
+            <h3 dir="ltr">Adobe Podcast</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">بيحسن جودة الصوت وبيشيل الضوضاء من التسجيلات. مجاني بعد تسجيل الدخول.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://podcast.adobe.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">L</span>
+          <div class="names">
+            <h3 dir="ltr">LALAL.AI</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">بيفصل الغنا والآلات من الأغنية. النسخة المجانية بتدي دقايق محدودة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.lalal.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">M</span>
+          <div class="names">
+            <h3 dir="ltr">Moises</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">بيفصل مسارات الأغنية ويغير السرعة والنغمة. فيه استخدام مجاني شهري محدود.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://moises.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="صوت وموسيقى">
+        <div class="card-top">
+          <span class="logo" style="--h:#12a594">A</span>
+          <div class="names">
+            <h3 dir="ltr">AIVA</h3>
+            <span class="tag">صوت وموسيقى</span>
+          </div>
+        </div>
+        <p class="desc">توليد موسيقى تصويرية بأسلوب ملحنين كبار. الخطة المجانية بحد تحميل شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.aiva.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="تصميم" style="--h:#8b5cf6">
+    <div class="group-head"><h2><i class="dotmark"></i>تصميم</h2><span class="count">9 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">C</span>
+          <div class="names">
+            <h3 dir="ltr">Canva</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">تصميم بوسترات وسوشيال ميديا وعروض مع أدوات AI جوه. الخطة المجانية فيها آلاف القوالب.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">F</span>
+          <div class="names">
+            <h3 dir="ltr">Figma</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">أداة تصميم واجهات وتعاون في نفس الوقت. الخطة المجانية كافية للمشاريع الشخصية.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.figma.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">F</span>
+          <div class="names">
+            <h3 dir="ltr">Framer</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">بناء مواقع كاملة من التصميم من غير كود. الخطة المجانية بتنشر على دومين فرامر.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.framer.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">M</span>
+          <div class="names">
+            <h3 dir="ltr">Microsoft Designer</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">تصميم بوسترات وصور بالذكاء الاصطناعي من مايكروسوفت. مجاني بحساب مايكروسوفت.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://designer.microsoft.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">U</span>
+          <div class="names">
+            <h3 dir="ltr">Uizard</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">بيحول الرسم اليدوي أو الوصف لنموذج واجهة قابل للتعديل. فيه خطة مجانية محدودة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://uizard.io/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">P</span>
+          <div class="names">
+            <h3 dir="ltr">Photoroom</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">شيل الخلفية وعمل صور منتجات احترافية. النسخة المجانية بتحميل بجودة عادية.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.photoroom.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">N</span>
+          <div class="names">
+            <h3 dir="ltr">Napkin AI</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">بيحول النص لرسوم بيانية وإنفوجرافيك جاهزة. مجاني في مرحلة البيتا.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.napkin.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">M</span>
+          <div class="names">
+            <h3 dir="ltr">Miro</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">بورد أبيض للتفكير والعصف الذهني مع مساعد AI. الخطة المجانية بتدي 3 بوردات.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://miro.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تصميم">
+        <div class="card-top">
+          <span class="logo" style="--h:#8b5cf6">A</span>
+          <div class="names">
+            <h3 dir="ltr">Adobe Express</h3>
+            <span class="tag">تصميم</span>
+          </div>
+        </div>
+        <p class="desc">تصميم سوشيال ميديا وفيديوهات قصيرة من أدوبي. الخطة المجانية فيها قوالب وخطوط كتير.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.adobe.com/express/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="برمجة" style="--h:#0f8bd6">
+    <div class="group-head"><h2><i class="dotmark"></i>برمجة</h2><span class="count">11 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">G</span>
+          <div class="names">
+            <h3 dir="ltr">GitHub Copilot</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد كود جوه محررك بيكمل ويشرح ويصلح. فيه خطة مجانية بحد استخدام شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">C</span>
+          <div class="names">
+            <h3 dir="ltr">Cursor</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">محرر كود فيه مساعد قوي لفهم المشروع والتعديل فيه. الخطة المجانية بتدي طلبات محدودة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://cursor.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">R</span>
+          <div class="names">
+            <h3 dir="ltr">Replit</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">بيئة تطوير كاملة في المتصفح مع مساعد AI. الخطة المجانية بتكفي للتجارب.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://replit.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">V</span>
+          <div class="names">
+            <h3 dir="ltr">v0</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">من فيرسل، بيحول الوصف لواجهات React جاهزة. بيديك كريدت مجاني شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://v0.app/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">B</span>
+          <div class="names">
+            <h3 dir="ltr">Bolt.new</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">بيشتغل تطبيق ويب كامل من وصف نصي في المتصفح. فيه رصيد مجاني يومي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://bolt.new/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">L</span>
+          <div class="names">
+            <h3 dir="ltr">Lovable</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">بناء تطبيقات ويب بالمحادثة مع ربط قاعدة بيانات. الخطة المجانية بحد رسائل يومي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://lovable.dev/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">G</span>
+          <div class="names">
+            <h3 dir="ltr">Google AI Studio</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">تجربة نماذج جيميني وبناء برومبتات مجانًا. مناسب للمطورين وعمل تجارب API.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">H</span>
+          <div class="names">
+            <h3 dir="ltr">Hugging Face</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">أكبر مكتبة نماذج مفتوحة المصدر مع مساحات تجربة. مجاني لحساب شخصي.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://huggingface.co/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">O</span>
+          <div class="names">
+            <h3 dir="ltr">Ollama</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">بيشغل نماذج مفتوحة على جهازك بدون إنترنت. مجاني بالكامل ومفتوح المصدر.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://ollama.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">L</span>
+          <div class="names">
+            <h3 dir="ltr">LM Studio</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">برنامج بواجهة سهلة لتشغيل النماذج على الكمبيوتر. مجاني للاستخدام الشخصي.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://lmstudio.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="برمجة">
+        <div class="card-top">
+          <span class="logo" style="--h:#0f8bd6">B</span>
+          <div class="names">
+            <h3 dir="ltr">Blackbox AI</h3>
+            <span class="tag">برمجة</span>
+          </div>
+        </div>
+        <p class="desc">مساعد كود للبحث السريع جوه الكود والمشاريع. فيه خطة مجانية.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.blackbox.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="إنتاجية" style="--h:#caa10a">
+    <div class="group-head"><h2><i class="dotmark"></i>إنتاجية</h2><span class="count">8 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">G</span>
+          <div class="names">
+            <h3 dir="ltr">Gemini Notebook</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">بيحول ملفاتك ومصادرك لملخصات وأسئلة وبودكاست صوتي. مجاني بحساب جوجل.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">O</span>
+          <div class="names">
+            <h3 dir="ltr">Otter.ai</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">تفريغ الاجتماعات ونوتس أوتوماتيك بالإنجليزي. الخطة المجانية 300 دقيقة شهريًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://otter.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">F</span>
+          <div class="names">
+            <h3 dir="ltr">Fireflies.ai</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">بيسجل اجتماعاتك ويلخصها ويكتب المهام. فيه خطة مجانية بحد دقايق تخزين.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://fireflies.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">Z</span>
+          <div class="names">
+            <h3 dir="ltr">Zapier</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">ربط التطبيقات ببعضها أوتوماتيك وأدوات AI. الخطة المجانية بتدي 100 مهمة شهريًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://zapier.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">G</span>
+          <div class="names">
+            <h3 dir="ltr">Gamma</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">بيعمل عروض تقديمية ومواقع من وصف نصي. بيديك 400 كريدت مجاني عند التسجيل.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://gamma.app/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">T</span>
+          <div class="names">
+            <h3 dir="ltr">Taskade</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">إدارة مهام ومشاريع مع مساعد AI للتفكيك. الخطة المجانية فيها مهام غير محدودة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.taskade.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">T</span>
+          <div class="names">
+            <h3 dir="ltr">tl;dv</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">بيسجل اجتماعات ميت وزوم ويلخصها أوتوماتيك. الخطة المجانية بحد تسجيلات شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://tldv.io/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="إنتاجية">
+        <div class="card-top">
+          <span class="logo" style="--h:#caa10a">F</span>
+          <div class="names">
+            <h3 dir="ltr">Fathom</h3>
+            <span class="tag">إنتاجية</span>
+          </div>
+        </div>
+        <p class="desc">بيسجل الاجتماعات ويلخصها ويكتب المهام أوتوماتيك. الخطة المجانية فيها تسجيلات غير محدودة بحد شهري للـ AI.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.fathom.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="بحث" style="--h:#16a34a">
+    <div class="group-head"><h2><i class="dotmark"></i>بحث</h2><span class="count">9 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">P</span>
+          <div class="names">
+            <h3 dir="ltr">Perplexity</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">محرك بحث بيرد بجواب مرتب مع مصادر. الخطة المجانية فيها بحث متقدم محدود يوميًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">E</span>
+          <div class="names">
+            <h3 dir="ltr">Elicit</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">بحث أكاديمي بيجيب أوراق علمية ويلخصها في جدول. فيه كريدت مجاني شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://elicit.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">C</span>
+          <div class="names">
+            <h3 dir="ltr">Consensus</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">بيدور في الأوراق العلمية ويطلع إجابة بالإجماع. الخطة المجانية بحد أسئلة شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://consensus.app/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">S</span>
+          <div class="names">
+            <h3 dir="ltr">Semantic Scholar</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">محرك بحث أكاديمي مجاني بملخصات ذكية وخرائط اقتباسات. مفيش اشتراك مطلوب.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.semanticscholar.org/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">R</span>
+          <div class="names">
+            <h3 dir="ltr">ResearchRabbit</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">خريطة أوراق علمية مرتبطة ببعضها للاستكشاف. مجاني بالكامل.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.researchrabbit.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">C</span>
+          <div class="names">
+            <h3 dir="ltr">Connected Papers</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">بيرسم شبكة أوراق مرتبطة بورقة معينة. النسخة المجانية بحد رسوم شهري.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.connectedpapers.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">S</span>
+          <div class="names">
+            <h3 dir="ltr">SciSpace</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">بيقرأ ويفسر الأوراق العلمية ويجاوب من جواها. فيه خطة مجانية.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://scispace.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">E</span>
+          <div class="names">
+            <h3 dir="ltr">Exa</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">بحث دلالي موجه للمطورين والوكلاء. بيديك كريدت مجاني عند التسجيل.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://exa.ai/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="بحث">
+        <div class="card-top">
+          <span class="logo" style="--h:#16a34a">Y</span>
+          <div class="names">
+            <h3 dir="ltr">You.com</h3>
+            <span class="tag">بحث</span>
+          </div>
+        </div>
+        <p class="desc">محرك بحث فيه أوضاع AI ووكلاء بحث. الخطة المجانية فيها استخدام محدود.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://you.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="group" data-cat="تعليم" style="--h:#dc2626">
+    <div class="group-head"><h2><i class="dotmark"></i>تعليم</h2><span class="count">8 أداة</span></div>
+    <div class="grid">
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">D</span>
+          <div class="names">
+            <h3 dir="ltr">Duolingo</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">تعلم لغات بطريقة اللعب مع شرح بالـ AI. النسخة المجانية كاملة بإعلانات.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.duolingo.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">Q</span>
+          <div class="names">
+            <h3 dir="ltr">Quizlet</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">كروت مذاكرة واختبارات وتوليد أسئلة من ملاحظاتك. فيه خطة مجانية.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://quizlet.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">P</span>
+          <div class="names">
+            <h3 dir="ltr">Photomath</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">بيصور مسائل الرياضيات ويشرح خطوات الحل. النسخة المجانية بتشرح خطوة واحدة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://photomath.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">M</span>
+          <div class="names">
+            <h3 dir="ltr">Mathway</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">حل مسائل رياضيات بخطوات لكل الفروع. النسخة المجانية بتدي الحل النهائي.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://www.mathway.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">W</span>
+          <div class="names">
+            <h3 dir="ltr">Wolfram Alpha</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">محرك حسابات بيرد على أسئلة رياضية وعلمية بدقة. النسخة المجانية فيها خطوات محدودة.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://www.wolframalpha.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">E</span>
+          <div class="names">
+            <h3 dir="ltr">ELSA Speak</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">بيصحح نطق الإنجليزي بالصوت. النسخة المجانية فيها دروس محدودة يوميًا.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://elsaspeak.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">Q</span>
+          <div class="names">
+            <h3 dir="ltr">Quizgecko</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">بيحول النص أو الفيديو لاختبارات وأسئلة. فيه خطة مجانية بحد أسئلة.</p>
+        <div class="card-foot">
+          <span class="pill free-tier">خطة مجانية</span>
+          <a class="go" href="https://quizgecko.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="card" data-cat="تعليم">
+        <div class="card-top">
+          <span class="logo" style="--h:#dc2626">K</span>
+          <div class="names">
+            <h3 dir="ltr">Knowt</h3>
+            <span class="tag">تعليم</span>
+          </div>
+        </div>
+        <p class="desc">كروت مذاكرة وملخصات مجانية للطلبة. بديل مجاني لكويزليت.</p>
+        <div class="card-foot">
+          <span class="pill free-yes">مجاني</span>
+          <a class="go" href="https://knowt.com/" target="_blank" rel="noopener noreferrer">افتح الأداة<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <p class="empty" id="empty">مفيش أداة بالاسم ده. جرّب كلمة تانية زي «صوت» أو «بحث».</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    صفحة ساكنة بالكامل: مفيش تسجيل ولا كوكيز ولا بيانات بتتجمع. <br>
+    اضغط <kbd>/</kbd> للبحث بسرعة. آخر تحديث للروابط: ديسمبر 2026.
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q'),
+      clearBtn = document.getElementById('clear'),
+      chips = Array.prototype.slice.call(document.querySelectorAll('.chip')),
+      groups = Array.prototype.slice.call(document.querySelectorAll('.group')),
+      cards = Array.prototype.slice.call(document.querySelectorAll('.card')),
+      empty = document.getElementById('empty'),
+      filter = 'all';
+
+  function norm(s){
+    return (s||'').toString().toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+      .replace(/[\u0623\u0625\u0622\u0627]/g,'\u0627')
+      .replace(/[\u0649\u064A]/g,'\u064A')
+      .replace(/\u0629/g,'\u0647')
+      .replace(/\u0624/g,'\u0648')
+      .replace(/[\u200E\u200F]/g,'')
+      .replace(/\s+/g,' ').trim();
+  }
+  groups.forEach(function(g){
+    var cEl = g.querySelector('.count');
+    if(cEl) cEl.setAttribute('data-total', cEl.textContent.replace(/[^0-9]/g,''));
+  });
+  cards.forEach(function(c){
+    c._t = norm(c.querySelector('h3').textContent + ' ' + c.querySelector('.desc').textContent + ' ' + c.querySelector('.tag').textContent + ' ' + c.querySelector('.pill').textContent);
+    c._c = c.getAttribute('data-cat');
+  });
+  function apply(){
+    var term = norm(q.value), shown = 0;
+    cards.forEach(function(c){
+      var okCat = (filter === 'all' || c._c === filter);
+      var okTerm = !term || c._t.indexOf(term) > -1;
+      var vis = okCat && okTerm;
+      c.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    groups.forEach(function(g){
+      var vis = g.querySelectorAll('.card:not([style*="display: none"])').length;
+      g.style.display = vis ? '' : 'none';
+      var cEl = g.querySelector('.count');
+      if(cEl){
+        var total = cEl.getAttribute('data-total');
+        cEl.textContent = (term && vis !== +total) ? (vis + ' من ' + total) : (total + ' أداة');
+      }
+    });
+    empty.classList.toggle('show', shown === 0);
+    clearBtn.classList.toggle('show', !!q.value);
+  }
+  q.addEventListener('input', apply);
+  clearBtn.addEventListener('click', function(){ q.value=''; q.focus(); apply(); });
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      ch.classList.add('is-active');
+      filter = ch.getAttribute('data-filter');
+      apply();
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === '/' && document.activeElement !== q){ e.preventDefault(); q.focus(); }
+    if(e.key === 'Escape' && document.activeElement === q){ q.value=''; apply(); }
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
